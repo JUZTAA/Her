@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Question</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#ffe6f0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+}
+
+.box{
+    text-align:center;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 0 15px rgba(0,0,0,.2);
+}
+
+button{
+    padding:12px 25px;
+    font-size:20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    margin:10px;
+}
+
+#yes{
+    background:#4CAF50;
+    color:white;
+}
+
+#no{
+    background:#f44336;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <h2>Do you miss me? ❤️</h2>
+
+    <button id="yes">Yes</button>
+    <button id="no">No</button>
+
+    <p id="result"></p>
+</div>
+
+<script>
+let size = 20;
+
+document.getElementById("no").onclick = function(){
+    size += 10;
+    document.getElementById("yes").style.fontSize = size + "px";
+    document.getElementById("yes").style.padding = (size/2) + "px " + size + "px";
+};
+
+document.getElementById("yes").onclick = function(){
+    document.getElementById("result").innerHTML =
+    "<h2>❤️ I knew it! ❤️</h2>";
+};
+</script>
+
+</body>
+</html>
